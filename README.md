@@ -1,201 +1,199 @@
-<!-- PROFILE HEADER -->
+
+<!-- ═════════════════════ HERO ═════════════════════ -->
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061B35,50:0756C9,100:00C6FF&height=220&section=header&text=ABINAYA%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Junior%20Full%20Stack%20Developer&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:061B35,50:0756C9,100:00C6FF\&height=220\&section=header\&text=ABINAYA%20S\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Junior%20Full%20Stack%20Developer\&descAlignY=58\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:071A2F,45:0756C9,100:00D4FF&text=ABINAYA%20S&fontSize=64&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn&stroke=00D4FF&strokeWidth=1" width="100%" />
 
-<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Junior+Full+Stack+Developer;React.js+%7C+JavaScript+%7C+Java;Spring+Boot+%7C+MySQL;Building+Modern+Web+Applications](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=21\&duration=3000\&pause=1000\&color=00C6FF\&center=true\&vCenter=true\&width=650\&lines=Junior+Full+Stack+Developer;React.js+%7C+JavaScript+%7C+Java;Spring+Boot+%7C+MySQL;Building+Modern+Web+Applications)" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=Junior+Full+Stack+Developer;Frontend+%7C+React.js+%7C+JavaScript;Java+%7C+Spring+Boot+%7C+MySQL;Turning+Ideas+Into+Web+Experiences" />
 
-<p>   \<a href="[https://www.linkedin.com/in/abinaya-senthilkumar-s/](https://www.linkedin.com/in/abinaya-senthilkumar-s/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://monumental-dasik-338df8.netlify.app/](https://monumental-dasik-338df8.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-00C6FF?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00C6FF?style=for-the-badge\&logo=google-chrome\&logoColor=white)" />   \</a>   \<a href="mailto\:sabinayabme\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<br/>
 
-<img src="[https://komarev.com/ghpvc/?username=Abinaya-0311&label=PROFILE+VIEWS&color=0756C9&style=for-the-badge](https://komarev.com/ghpvc/?username=Abinaya-0311\&label=PROFILE+VIEWS\&color=0756C9\&style=for-the-badge)" />
+<a href="https://www.linkedin.com/in/abinaya-senthilkumar-s/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://monumental-dasik-338df8.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-00AEEF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+<a href="mailto:sabinayabme@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=Abinaya-0311&style=flat-square&color=0756C9&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## `01` — About Me
 
-```yaml
-Name: Abinaya S
-Role: Junior Full Stack Developer
-Education: B.E. Biomedical Engineering
-Experience: 1+ Year Practical Website Development
-Focus:
-  - Frontend Development
-  - Full Stack Web Applications
-  - Responsive UI Development
-  - Backend & Database Integration
-Currently Exploring:
-  - Java & Spring Boot
-  - React.js
-  - MySQL
-  - AI-Assisted Development
-```
+<img align="right" width="145" src="https://skillicons.dev/icons?i=react,java,spring,mysql&perline=2" />
 
-- 💻 Contributed to 18+ responsive websites and client projects.
-- ⚛️ Working with React.js, JavaScript, HTML and CSS.
-- ☕ Expanding backend skills with Java, Spring Boot and REST APIs.
-- 🗄️ Exploring database development with MySQL.
-- 🚀 Interested in building practical, scalable web applications.
+I'm a **Junior Full Stack Developer** with 1+ year of practical website development experience, focused on building responsive, user-friendly web experiences.
 
----
+- 💻 Contributed to **18+ website development projects**.
+- ⚛️ Frontend development using React.js, JavaScript, HTML and CSS.
+- ☕ Developing backend skills with Java and Spring Boot.
+- 🗄️ Learning REST API integration and MySQL database development.
+- 🚀 Interested in building practical, maintainable web applications.
 
-## 🛠️ Technology Stack
+<br clear="right"/>
 
-### 🎨 Frontend
+## `02` — Technical Arsenal
 
-<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress)" /> \</p>
+<div align="center">
 
-### ⚙️ Backend & Database
+**FRONTEND DEVELOPMENT**
 
-<p> \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,php](https://skillicons.dev/icons?i=java,spring,mysql,php)" /> \</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress" />
 
-### 🔧 Tools & Platforms
+**BACKEND & DATABASE**
 
-<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,netlify](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,netlify)" /> \</p>
+<img src="https://skillicons.dev/icons?i=java,spring,php,mysql" />
 
----
+**DEVELOPMENT TOOLS**
 
-## 🚀 Featured Projects
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,netlify" />
 
-\<table> \<tr> \<td width="50%" valign="top">
+</div>
 
-### 🌐 JobConnect
+## `03` — Featured Projects
 
-A full-stack job portal designed to connect job seekers and recruiters.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tech Stack**
+### 🔗 JobConnect
 
+**Full Stack Job Portal**
+
+A job portal project built to connect job seekers and recruiters.
+
+**Technologies**
 - React.js
 - Java
 - Spring Boot
 - MySQL
-- JWT
+- JWT Authentication
 
-</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🏥 AI-Assisted Anesthesia Management
 
-Academic project combining biomedical engineering and software development.
+**Biomedical + Software Project**
 
-**Tech Stack**
+An academic project combining biomedical engineering concepts with a web-based software application.
 
-- Python
-- Flask
+**Technologies**
+- Python & Flask
 - HTML & CSS
 - JavaScript
 - MySQL
 
-</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🖥️ SoftHub
+### 🌐 Client Website Development
 
-Software management platform with a responsive user interface.
+**Real-World Website Delivery**
 
-**Live Demo**
+Contributed to business websites across different industries, focusing on responsive layouts, user experience and website implementation.
 
-[Visit Portfolio](https://monumental-dasik-338df8.netlify.app/)
+**Focus Areas**
+- Responsive UI
+- Website development
+- Content presentation
+- Cross-device usability
 
-</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 🌍 Client Website Development
+### 🧩 Full Stack Development
 
-Contributed to business websites across multiple industries with focus on responsive design and usability.
+**Continuous Technical Growth**
 
-**Experience:** 18+ websites
+Expanding from frontend implementation into backend development and database integration.
+
+**Current Focus**
+- Java & Spring Boot
+- REST API development
+- MySQL
+- Authentication workflows
 
 </td>
 </tr>
 </table>
 
----
-
-## 🌍 Client Website Projects
+## `04` — Client Website Portfolio
 
 <details>
-<summary>\<b>View all 20 selected client projects\</b>\</summary>
+<summary><b>Explore 20 selected client website projects</b></summary>
 
-1. Adhuran Digital Land Survey
-2. SShree Threads India
-3. REC
-4. Kernoxa
-5. Mano Dental
-6. Guru Peanut
-7. UMA Tiles Mart
-8. eTouch Solutions
-9. Sugam
-10. S.K.T.
-11. Sri Thirukumaran Chits Pvt. Ltd.
-12. NEWS Logistixs
-13. Classic Water
-14. Gurukulam Academy
-15. NCK Borewells
-16. Aarumugas Wedding & Photoshoots
-17. Shivam Events
-18. Elumalayan Interiors
-19. Mono Architect
-20. AVGM Real Estate
+| # | Project |
+|---:|---|
+| 01 | Adhuran Digital Land Survey |
+| 02 | SShree Threads India |
+| 03 | REC |
+| 04 | Kernoxa |
+| 05 | Mano Dental |
+| 06 | Guru Peanut |
+| 07 | UMA Tiles Mart |
+| 08 | eTouch Solutions |
+| 09 | Sugam |
+| 10 | S.K.T. |
+| 11 | Sri Thirukumaran Chits Pvt. Ltd. |
+| 12 | NEWS Logistixs |
+| 13 | Classic Water |
+| 14 | Gurukulam Academy |
+| 15 | NCK Borewells |
+| 16 | Aarumugas Wedding & Photoshoots |
+| 17 | Shivam Events |
+| 18 | Elumalayan Interiors |
+| 19 | Mono Architect |
+| 20 | AVGM Real Estate |
 
 </details>
 
----
-
-## 📊 GitHub Analytics
+## `05` — GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Abinaya-0311&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=Abinaya-0311\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00C6FF\&icon_color=00C6FF\&text_color=FFFFFF)" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Abinaya-0311&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=00D4FF&icon_color=00D4FF&text_color=E6EDF3" />
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00C6FF\&text_color=FFFFFF)" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=00D4FF&text_color=E6EDF3" />
+
+<img src="https://streak-stats.demolab.com?user=Abinaya-0311&theme=tokyonight&hide_border=true&background=0B1220&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" width="90%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311&bg_color=0B1220&color=00D4FF&line=0756C9&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
-## 🔥 Contribution Streak
+## `06` — Current Learning Path
 
 <div align="center">
 
-<img src="[https://streak-stats.demolab.com?user=Abinaya-0311&theme=tokyonight&hide_border=true&background=0D1117&ring=00C6FF&fire=00C6FF&currStreakLabel=00C6FF](https://streak-stats.demolab.com?user=Abinaya-0311\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00C6FF\&fire=00C6FF\&currStreakLabel=00C6FF)" width="90%" />
+| Area | Focus |
+|---|---|
+| ⚛️ Frontend | React.js, JavaScript, responsive UI |
+| ☕ Backend | Java, Spring Boot |
+| 🔗 Integration | REST APIs, authentication |
+| 🗄️ Database | MySQL, relational database design |
+| 🧪 Engineering | Testing, debugging, clean code |
+| 🚀 Deployment | Git, GitHub, hosting and deployment |
 
 </div>
 
-## 📈 Contribution Activity
+## `07` — Let's Connect
 
 <div align="center">
 
-<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311&bg_color=0D1117&color=00C6FF&line=0756C9&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311\&bg_color=0D1117\&color=00C6FF\&line=0756C9\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+I'm interested in opportunities where I can contribute to real-world software development, strengthen my full-stack skills and grow as a developer.
 
-</div>
+<a href="https://www.linkedin.com/in/abinaya-senthilkumar-s/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
----
+<a href="https://monumental-dasik-338df8.netlify.app/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-00AEEF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
 
-## 🌱 Currently Learning
+<br/><br/>
 
-- ⚛️ Advanced JavaScript & React.js
-- ☕ Java & Spring Boot
-- 🔗 REST API Development
-- 🗄️ MySQL & Database Design
-- 🔐 Backend Integration & Authentication
-- 🤖 AI-Assisted Development Workflows
+**"Build. Learn. Improve. Repeat."**
 
-## 🎯 Career Goals
-
-- Build complete full-stack applications.
-- Improve backend development and database skills.
-- Follow clean coding and software development practices.
-- Strengthen testing, security and deployment knowledge.
-- Build useful real-world software solutions.
-
----
-
-<div align="center">
-
-### 💬 Developer Mindset
-
-*"First, solve the problem. Then, write the code."*
-
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0756C9,100:061B35&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C6FF,50:0756C9,100:061B35\&height=120\&section=footer)" width="100%" />
-
-**⭐ Thanks for visiting my GitHub profile!**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00D4FF,50:0756C9,100:071A2F&section=footer" width="100%" />
 
 </div>
