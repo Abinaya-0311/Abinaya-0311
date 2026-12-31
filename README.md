@@ -1,94 +1,120 @@
-# 👋 Hi, I'm Abinaya S
+<!-- PROFILE HEADER -->
 
-<h3 align="center">Junior Full Stack Developer</h3>
+<div align="center">
 
-<p align="center">
-  Building responsive web applications and continuously growing my full-stack development skills.
-</p>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061B35,50:0756C9,100:00C6FF&height=220&section=header&text=ABINAYA%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Junior%20Full%20Stack%20Developer&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:061B35,50:0756C9,100:00C6FF\&height=220\&section=header\&text=ABINAYA%20S\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Junior%20Full%20Stack%20Developer\&descAlignY=58\&animation=fadeIn)" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Junior+Full+Stack+Developer;React.js+%7C+JavaScript+%7C+HTML+%7C+CSS;Java+%7C+Spring+Boot+%7C+MySQL;Building+Real-World+Web+Projects" alt="Typing SVG" />
-</p>
+<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Junior+Full+Stack+Developer;React.js+%7C+JavaScript+%7C+Java;Spring+Boot+%7C+MySQL;Building+Modern+Web+Applications](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=21\&duration=3000\&pause=1000\&color=00C6FF\&center=true\&vCenter=true\&width=650\&lines=Junior+Full+Stack+Developer;React.js+%7C+JavaScript+%7C+Java;Spring+Boot+%7C+MySQL;Building+Modern+Web+Applications)" />
 
----
+<p>   \<a href="[https://www.linkedin.com/in/abinaya-senthilkumar-s/](https://www.linkedin.com/in/abinaya-senthilkumar-s/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://monumental-dasik-338df8.netlify.app/](https://monumental-dasik-338df8.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-00C6FF?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00C6FF?style=for-the-badge\&logo=google-chrome\&logoColor=white)" />   \</a>   \<a href="mailto\:sabinayabme\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-## 🚀 About Me
+<img src="[https://komarev.com/ghpvc/?username=Abinaya-0311&label=PROFILE+VIEWS&color=0756C9&style=for-the-badge](https://komarev.com/ghpvc/?username=Abinaya-0311\&label=PROFILE+VIEWS\&color=0756C9\&style=for-the-badge)" />
 
-- 💻 Junior Full Stack Developer with 1+ year of practical website development experience.
-- 🌐 Contributed to 18+ responsive websites and client projects.
-- 🎓 B.E. Biomedical Engineering Graduate.
-- ⚛️ Working with React.js, JavaScript, HTML5, CSS3 and modern frontend technologies.
-- ☕ Expanding my skills in Java, Spring Boot, REST APIs and MySQL.
-- 🛠️ Interested in building scalable web applications and improving user experiences.
-- 🎯 Focused on growing as a Full Stack Developer.
+</div>
 
 ---
 
-## 🌐 Connect With Me
+## 👩‍💻 About Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abinaya-senthilkumar-s/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://monumental-dasik-338df8.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:sabinayabme@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+```yaml
+Name: Abinaya S
+Role: Junior Full Stack Developer
+Education: B.E. Biomedical Engineering
+Experience: 1+ Year Practical Website Development
+Focus:
+  - Frontend Development
+  - Full Stack Web Applications
+  - Responsive UI Development
+  - Backend & Database Integration
+Currently Exploring:
+  - Java & Spring Boot
+  - React.js
+  - MySQL
+  - AI-Assisted Development
+```
+
+- 💻 Contributed to 18+ responsive websites and client projects.
+- ⚛️ Working with React.js, JavaScript, HTML and CSS.
+- ☕ Expanding backend skills with Java, Spring Boot and REST APIs.
+- 🗄️ Exploring database development with MySQL.
+- 🚀 Interested in building practical, scalable web applications.
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technology Stack
 
-### Frontend Development
+### 🎨 Frontend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress" alt="Frontend Skills" />
-</p>
+<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress)" /> \</p>
 
-### Backend & Database
+### ⚙️ Backend & Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,php" alt="Backend and Database Skills" />
-</p>
+<p> \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,php](https://skillicons.dev/icons?i=java,spring,mysql,php)" /> \</p>
 
-### Development Tools
+### 🔧 Tools & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite" alt="Development Tools" />
-</p>
+<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,netlify](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite,netlify)" /> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌐 JobConnect – Job Portal
+\<table> \<tr> \<td width="50%" valign="top">
 
-A full-stack job portal project designed to connect job seekers and recruiters.
+### 🌐 JobConnect
 
-**Technologies:** React.js, Java, Spring Boot, MySQL, JWT
+A full-stack job portal designed to connect job seekers and recruiters.
 
-### 🏥 AI-Assisted Anesthesia Management System
+**Tech Stack**
 
-An academic project combining biomedical engineering concepts with software development.
+- React.js
+- Java
+- Spring Boot
+- MySQL
+- JWT
 
-**Technologies:** Python, Flask, HTML, CSS, JavaScript, MySQL
+</td> \<td width="50%" valign="top">
 
-### 🖥️ SoftHub – Software Management Platform
+### 🏥 AI-Assisted Anesthesia Management
 
-A web-based software management platform focused on presenting software-related information through a responsive user interface.
+Academic project combining biomedical engineering and software development.
 
-**Live Demo:** [View Portfolio](https://monumental-dasik-338df8.netlify.app/)
+**Tech Stack**
+
+- Python
+- Flask
+- HTML & CSS
+- JavaScript
+- MySQL
+
+</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 🖥️ SoftHub
+
+Software management platform with a responsive user interface.
+
+**Live Demo**
+
+[Visit Portfolio](https://monumental-dasik-338df8.netlify.app/)
+
+</td> \<td width="50%" valign="top">
+
+### 🌍 Client Website Development
+
+Contributed to business websites across multiple industries with focus on responsive design and usability.
+
+**Experience:** 18+ websites
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🌍 Client Website Projects
 
-Developed and contributed to responsive business websites across multiple industries, focusing on modern UI, mobile responsiveness, usability and frontend implementation.
-
-**Selected Client Projects:**
+<details>
+<summary>\<b>View all 20 selected client projects\</b>\</summary>
 
 1. Adhuran Digital Land Survey
 2. SShree Threads India
@@ -111,55 +137,65 @@ Developed and contributed to responsive business websites across multiple indust
 19. Mono Architect
 20. AVGM Real Estate
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abinaya-0311&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+</details>
 
 ---
 
-## 📈 Contribution Graph
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
-</p>
+<div align="center">
+
+<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Abinaya-0311&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=Abinaya-0311\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00C6FF\&icon_color=00C6FF\&text_color=FFFFFF)" />
+
+<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00C6FF\&text_color=FFFFFF)" />
+
+</div>
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="[https://streak-stats.demolab.com?user=Abinaya-0311&theme=tokyonight&hide_border=true&background=0D1117&ring=00C6FF&fire=00C6FF&currStreakLabel=00C6FF](https://streak-stats.demolab.com?user=Abinaya-0311\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00C6FF\&fire=00C6FF\&currStreakLabel=00C6FF)" width="90%" />
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311&bg_color=0D1117&color=00C6FF&line=0756C9&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311\&bg_color=0D1117\&color=00C6FF\&line=0756C9\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+
+</div>
 
 ---
 
 ## 🌱 Currently Learning
 
-- Advanced JavaScript (ES6+)
-- React.js and component-based development
-- Java and Spring Boot
-- REST API development
-- MySQL and database design
-- Backend integration and authentication
-- AI-assisted development workflows
+- ⚛️ Advanced JavaScript & React.js
+- ☕ Java & Spring Boot
+- 🔗 REST API Development
+- 🗄️ MySQL & Database Design
+- 🔐 Backend Integration & Authentication
+- 🤖 AI-Assisted Development Workflows
+
+## 🎯 Career Goals
+
+- Build complete full-stack applications.
+- Improve backend development and database skills.
+- Follow clean coding and software development practices.
+- Strengthen testing, security and deployment knowledge.
+- Build useful real-world software solutions.
 
 ---
 
-## 🎯 Career Focus
+<div align="center">
 
-- Build end-to-end full-stack applications.
-- Strengthen backend and database development skills.
-- Improve code quality, testing and deployment practices.
-- Explore AI tools to improve development productivity.
-- Contribute to meaningful real-world software projects.
+### 💬 Developer Mindset
 
----
+*"First, solve the problem. Then, write the code."*
 
-## 💬 Favorite Quote
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0756C9,100:061B35&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C6FF,50:0756C9,100:061B35\&height=120\&section=footer)" width="100%" />
 
-> "First, solve the problem. Then, write the code." — John Johnson
+**⭐ Thanks for visiting my GitHub profile!**
 
----
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-  <br />
-  Let's connect and build something useful together.
-</p>
+</div>
