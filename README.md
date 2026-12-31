@@ -1,150 +1,144 @@
-👋 Hi, I'm Abinaya S
+# 👋 Hi, I'm Abinaya S
 
-<h3 align="center"> 💻 Junior Full Stack Developer | Frontend Enthusiast | Biomedical Engineer </h3>
+<h3 align="center">Junior Full Stack Developer</h3>
 
-<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Junior+Full+Stack+Developer;Frontend+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React;Always+Learning+New+Technologies;Building+Modern+Web+Applications" /> </p>
+\<p align="center">   Building responsive web applications and continuously growing my full-stack development skills. \</p>
 
-🚀 About Me
-💻 Junior Full Stack Developer passionate about creating responsive and modern websites.
-🎓 BE Biomedical Engineering Graduate.
-🌱 Currently learning React.js, JavaScript, Python Flask, MySQL, and Full Stack Development.
-🚀 Built multiple real-world websites and client projects.
-🎯 Interested in Frontend Development, UI/UX, and Full Stack Web Development.
-🤝 Open to internships, freelance work, and full-time opportunities.
-⚡ Fun Fact: I enjoy transforming UI designs into fully responsive websites.
-🌐 Connect With Me
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Frontend+Developer;React.js+%7C+JavaScript+%7C+HTML+%7C+CSS;Learning+Java+%7C+Spring+Boot+%7C+MySQL;Building+Real-World+Web+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&center=true\&vCenter=true\&width=750\&lines=Frontend+Developer;React.js+%7C+JavaScript+%7C+HTML+%7C+CSS;Learning+Java+%7C+Spring+Boot+%7C+MySQL;Building+Real-World+Web+Projects)" /> \</p>
 
-<p align="left">
+---
 
-<a href="https://www.linkedin.com/in/abinaya-senthilkumar-614a86287/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+## 🚀 About Me
 
-<a href="https://monumental-dasik-338df8.netlify.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+- 💻 Junior Frontend Developer with 1+ year of practical website development experience.
+- 🌐 Contributed to 18+ responsive websites and client projects.
+- 🎓 B.E. Biomedical Engineering Graduate.
+- ⚛️ Working with React.js, JavaScript, HTML5, CSS3 and modern frontend technologies.
+- ☕ Expanding my skills in Java, Spring Boot, REST APIs and MySQL.
+- 🛠️ Interested in building scalable web applications and improving user experiences.
+- 🎯 Working towards becoming a Full Stack Developer.
 
-<a href="mailto:sabinayabme@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+## 🌐 Connect With Me
 
-</p>
-💻 Tech Stack
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/abinaya-senthilkumar-s/](https://www.linkedin.com/in/abinaya-senthilkumar-s/)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://monumental-dasik-338df8.netlify.app/](https://monumental-dasik-338df8.netlify.app/)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=google-chrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:sabinayabme\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ## 💻 Tech Stack
 
-<p align="center">
+**Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,java,python,flask,mysql,bootstrap,tailwind,git,github,vscode,figma,postman,vite&perline=8"/>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,wordpress)" />
+\</p>
 
-</p>
+**Backend & Database**
 
-🚀 Featured Projects
-🌐 JobConnect
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,php](https://skillicons.dev/icons?i=java,spring,mysql,php)" />
+\</p>
 
-A Full Stack Job Portal for job seekers and recruiters.
+**Development Tools**
 
-Tech Stack
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vite)" />
+\</p>
 
-React Spring Boot MySQL
+## 🚀 Featured Projects
 
-🎯 AI Assisted Anesthesia Management System
+### 🌐 JobConnect – Job Portal
 
-Final Year Biomedical Engineering Project integrating Machine Learning with healthcare.
+A full-stack job portal project designed to connect job seekers and recruiters.
 
-Tech Stack
+**Technologies:** React.js, Java, Spring Boot, MySQL, JWT
 
-Python Flask HTML CSS JavaScript MySQL
+### 🏥 AI-Assisted Anesthesia Management System
 
-🌍 Client Websites
+An academic project combining biomedical engineering concepts with software development.
 
-Designed and developed responsive business websites for various clients.
+**Technologies:** Python, Flask, HTML, CSS, JavaScript, MySQL
 
-Projects
+### 🖥️ SoftHub – Software Management Platform
 
-AVGM Real Estate
-Gurukulam Academy
-Shivam Events
-Sri Elumalayan Interiors
-Aarumugas Wedding & Photoshoots
-📊 GitHub Stats
+A web-based software management platform focused on presenting software-related information through a responsive user interface.
 
-<p align="center">
+**Live Demo:** [https://monumental-dasik-338df8.netlify.app/](https://monumental-dasik-338df8.netlify.app/)
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+## 🌍 Client Website Projects
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+Developed and contributed to responsive business websites across multiple industries, focusing on modern UI, mobile responsiveness, usability and frontend implementation.
 
-</p>
+**Selected Client Projects:**
 
-## 📊 GitHub Stats
+1. AVGM Real Estate
+2. Mono Architect
+3. Elumalayan Interiors
+4. Shivam Events
+5. Aarumugas Wedding & Photoshoots
+6. NCK Borewells
+7. Gurukulam Academy
+8. Classic Water
+9. NEWS Logistixs
+10. Sri Thirukumaran Chits Pvt. Ltd.
+11. S.K.T.
+12. Sugam
+13. eTouch Solutions
+14. UMA Tiles Mart
+15. Guru Peanut
+16. Mano Dental
+17. Kernoxa
+18. REC
+19. SShree Threads India
+20. Adhuran Digital Land Survey
+21. Karur Crackers
 
-<p align="center">
+## 📊 GitHub Statistics
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Abinaya-0311&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Abinaya-0311&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Abinaya-0311\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Abinaya-0311\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ## 📈 Contribution Graph
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311&theme=tokyo-night"/>
-
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Abinaya-0311&theme=tokyonight&no-frame=true&margin-w=10"/>
-
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Abinaya-0311\&theme=tokyo-night\&hide_border=true)" />
+\</p>
 
 ## 🌱 Currently Learning
 
-- ⚛️ React.js
-- 📜 Advanced JavaScript (ES6+)
-- 🐍 Python Flask
-- 🗄️ MySQL
-- 💻 Full Stack Web Development
-- 🌿 Git & GitHub
+- Advanced JavaScript (ES6+)
+- React.js and component-based development
+- Java and Spring Boot
+- REST API development
+- MySQL and database design
+- Backend integration and authentication
+- AI-assisted development workflows
 
----
+## 🎯 Career Focus
 
-## 🎯 Career Goals
-
-- 🚀 Become a Professional Full Stack Developer
-- 🌍 Build Modern & Responsive Web Applications
-- 💼 Secure a Software Developer Role
-- 📚 Master React & Backend Development
-- 🤝 Contribute to Open Source Projects
-- ☁️ Learn Cloud Deployment & DevOps
-
----
+- Build end-to-end full-stack applications.
+- Strengthen backend and database development skills.
+- Improve code quality, testing and deployment practices.
+- Explore AI tools to improve development productivity.
+- Contribute to meaningful real-world software projects.
 
 ## 💬 Favorite Quote
 
-> **"First, solve the problem. Then, write the code."** — John Johnson
-## 👀 Profile Views
+> "First, solve the problem. Then, write the code." — John Johnson
 
-<p align="center">
+---
 
-<img src="https://komarev.com/ghpvc/?username=Abinaya-0311&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-
-</p>
-<h3 align="center">
-
-⭐ Thanks for visiting my profile ⭐
-
-</h3>
-
-<p align="center">
-
-If you like my work, consider giving a ⭐ to my repositories and connecting with me.
-
-</p>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+&#x20; \<br/>
+&#x20; Let's connect and build something useful together.
+\</p>
