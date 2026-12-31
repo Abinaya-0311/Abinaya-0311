@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Abinaya S. — Junior Full Stack Developer</title>
+<desc id="desc">Botanical editorial poster with forest green paper, hand-drawn leaves, technical grid, and bold typography.</desc>
+<defs>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#A8C58A" stroke-opacity=".13" stroke-width="1"/>
+  </pattern>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.25" fill="#DDE9B9" opacity=".42"/>
+  </pattern>
+  <clipPath id="panel"><rect x="0" y="0" width="1200" height="440" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="1200" height="440" fill="#102F24"/>
+  <rect width="1200" height="440" fill="url(#grid)"/>
+  <path d="M0 350H1200" stroke="#DDE9B9" stroke-opacity=".3"/>
+  <path d="M840 0V440M880 0V440" stroke="#DDE9B9" stroke-opacity=".12"/>
+  <rect x="810" y="34" width="340" height="370" fill="url(#dots)" opacity=".9"/>
+  <path d="M910 365C900 280 930 185 1060 75" fill="none" stroke="#A8C58A" stroke-width="4"/>
+  <path d="M980 288C910 285 878 248 882 207C932 208 970 235 980 288Z" fill="#789B52" stroke="#DDE9B9" stroke-width="2"/>
+  <path d="M984 270C1032 256 1065 220 1064 175C1017 178 987 213 984 270Z" fill="#285C3B" stroke="#DDE9B9" stroke-width="2"/>
+  <path d="M1015 192C967 173 953 134 971 99C1015 120 1030 155 1015 192Z" fill="#91B86A" stroke="#DDE9B9" stroke-width="2"/>
+  <path d="M1022 159C1072 151 1099 118 1090 78C1045 89 1020 120 1022 159Z" fill="#557C46" stroke="#DDE9B9" stroke-width="2"/>
+  <path d="M980 288L930 224M984 270L1044 192M1015 192L982 127M1022 159L1075 104" stroke="#F4F0D9" stroke-width="1.6" opacity=".8"/>
+  <circle cx="1092" cy="326" r="52" fill="none" stroke="#DDE9B9" stroke-opacity=".7"/>
+  <circle cx="1092" cy="326" r="38" fill="none" stroke="#DDE9B9" stroke-opacity=".35" stroke-dasharray="3 6"/>
+  <path d="M1092 267V385M1033 326H1151" stroke="#DDE9B9" stroke-opacity=".45"/>
+  <text x="70" y="68" fill="#DDE9B9" font-family="monospace" font-size="15" letter-spacing="4">INDEPENDENT DEVELOPER / FIELD NOTES 001</text>
+  <text x="65" y="196" fill="#F4F0D9" font-family="Georgia,serif" font-size="102" font-weight="bold" letter-spacing="-5">ABINAYA S.</text>
+  <path d="M72 218H735" stroke="#91B86A" stroke-width="5"/>
+  <text x="74" y="270" fill="#DDE9B9" font-family="monospace" font-size="23" letter-spacing="3">JUNIOR FULL STACK DEVELOPER</text>
+  <text x="75" y="320" fill="#F4F0D9" font-family="Georgia,serif" font-size="23" font-style="italic">Building thoughtful interfaces.</text>
+  <text x="75" y="352" fill="#F4F0D9" font-family="Georgia,serif" font-size="23" font-style="italic">Growing beyond the frontend.</text>
+  <text x="75" y="403" fill="#A8C58A" font-family="monospace" font-size="13" letter-spacing="3">DESIGN  /  CODE  /  ITERATE</text>
+  <text x="1120" y="50" text-anchor="end" fill="#DDE9B9" font-family="monospace" font-size="12">COORD. 11°N / 78°E</text>
+</g>
+</svg>
